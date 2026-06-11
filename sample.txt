@@ -1,0 +1,1 @@
+This is a sample file created during the Git/GitHub lab practice.
